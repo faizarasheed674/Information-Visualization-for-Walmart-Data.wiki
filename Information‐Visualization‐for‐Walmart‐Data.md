@@ -6,7 +6,7 @@ https://data.world/tommywilczek/walmart
 File Name: myCity.csv
 ## 
 The data is imported from a csv file. The data set contain more than 10 thousand tuples and many attributes.
-Attributes
+1. •	Attributes
 1. •	 RegionName	
 1. •	City	
 1. •	State	
