@@ -56,3 +56,26 @@ Two Colours are there:
 Cities are presented by different colours.
 
 ![image](https://github.com/faizarasheed674/Information-Visualization-for-Walmart-Data/assets/63879679/3dbbec57-9c21-4478-955c-92d86977ae57)
+![image](https://github.com/faizarasheed674/Information-Visualization-for-Walmart-Data/assets/63879679/326c4e1a-d9d4-4471-bd7f-99ad2ca3af88)
+# Compute ratio of Gain by comparing YOY with Sellforgain
+Attributes: (sellForGain, YOY)
+![image](https://github.com/faizarasheed674/Information-Visualization-for-Walmart-Data/assets/63879679/c5d6bae3-b98f-4758-b5fc-b46644f76615)
+## Find cities with higher Health Index
+Attributes: (City Name, MarketHealthindex)
+![image](https://github.com/faizarasheed674/Information-Visualization-for-Walmart-Data/assets/63879679/dafc5729-5e34-470e-bd5f-1cb6b6d55799)
+## Find frequency of states in Walmart data 
+Attributes: (state)
+![image](https://github.com/faizarasheed674/Information-Visualization-for-Walmart-Data/assets/63879679/f0a65884-74c3-490b-955f-a6b3e7c335d8)
+# Visualization Techniques 
+# Parallel Coordinates 
+In this visualization from column 7 to 12 columns are grouped as parallel coordinates. The names of attributes are mentioned in x-axis. On y-axis the market health index attribute scale is used.
+![image](https://github.com/faizarasheed674/Information-Visualization-for-Walmart-Data/assets/63879679/885691e0-8679-4828-a21c-1545694e9427)
+## Scatter Plots
+In this visualization, co-relation between 5 attributes is shown and their trends.
+![image](https://github.com/faizarasheed674/Information-Visualization-for-Walmart-Data/assets/63879679/14683132-c7ad-4682-ae5c-ea6d52d190c8)
+
+
+
+
+
+
